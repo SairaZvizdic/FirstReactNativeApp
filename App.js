@@ -4,7 +4,7 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
 import MainScreen from "./screens/MainScreen"
 import {ExerciseScreen} from "./screens/ExerciseScreen"
-
+import { ListScreen} from "./screens/ListScreen"
 const Stack = createStackNavigator();
 
 
